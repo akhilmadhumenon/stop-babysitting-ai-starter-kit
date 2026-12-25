@@ -1,0 +1,25 @@
+---
+description: Core engineering contract, scope limits, and permission gates for Cursor Agent
+globs:
+alwaysApply: true
+---
+
+# Cursor Agent Contract
+
+## 1. Spec & Context
+- Always read the pinned `@spec` / `docs/spec.md` and related test files before editing.
+- If code behavior conflicts with the spec, align the code to the spec rather than preserving existing bugs.
+
+## 2. Multi-File Discipline
+- Address root causes across **Logic**, **Storage**, **Error Handling**, and **Tests** in a single cohesive pass.
+- Do not modify files outside the requested scope or rename public interfaces without confirmation.
+- Never delete or weaken existing tests to turn a test run green.
+
+## 3. Concrete Guardrails
+- Avoid floating-point math for money; use whole minor units and follow the spec's remainder rule.
+- Pass storage values strictly as query parameters.
+- Return `400`/`422` for bad requests and `404` for missing records—no catch-all `500` masking.
+
+## 4. Terminal & Review Gate
+- Run unit tests and linters after edits, read any failures, and iterate until green.
+- Never run `git push`, destructive deletes, or package installs without explicit user approval.

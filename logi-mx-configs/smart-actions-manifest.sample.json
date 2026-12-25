@@ -1,0 +1,140 @@
+{
+  "name": "Stop Babysitting AI \u2014 Developer Smart Actions Reference",
+  "version": "1.0.0",
+  "note": "Human-readable reference specification for recreating these Smart Actions in Logi Options+. Export your own native Logi Options+ backup file from Smart Actions -> Manage -> Export.",
+  "smart_actions": [
+    {
+      "id": "stack_trace_triage",
+      "title": "Triage Stack Trace",
+      "trigger": {
+        "device": "MX Master 4",
+        "input": "Actions Ring \u2014 North Slice"
+      },
+      "steps": [
+        {
+          "type": "keystroke",
+          "keys": [
+            "MOD",
+            "C"
+          ]
+        },
+        {
+          "type": "delay_ms",
+          "value": 500
+        },
+        {
+          "type": "focus_app",
+          "app": "Cursor / Antigravity / VS Code"
+        },
+        {
+          "type": "delay_ms",
+          "value": 500
+        },
+        {
+          "type": "keystroke",
+          "keys": [
+            "MOD",
+            "L"
+          ]
+        },
+        {
+          "type": "insert_text",
+          "text": "Root-cause this error trace against our spec. List affected files first, do not edit yet:\n"
+        },
+        {
+          "type": "keystroke",
+          "keys": [
+            "MOD",
+            "V"
+          ]
+        },
+        {
+          "type": "keystroke",
+          "keys": [
+            "ENTER"
+          ]
+        },
+        {
+          "type": "haptic_feedback",
+          "device": "MX Master 4",
+          "pattern": "subtle_tick"
+        }
+      ]
+    },
+    {
+      "id": "spec_plan_mode",
+      "title": "Inject Spec & Plan Mode",
+      "trigger": {
+        "device": "MX Master 4",
+        "input": "Actions Ring \u2014 North-East Slice"
+      },
+      "steps": [
+        {
+          "type": "keystroke",
+          "keys": [
+            "SHIFT",
+            "TAB"
+          ]
+        },
+        {
+          "type": "delay_ms",
+          "value": 300
+        },
+        {
+          "type": "insert_text",
+          "text": "Read @docs/spec.md. Make [behavior] match it across logic, storage, and errors. Only edit [folders]. Run [test cmd] and show git diff."
+        },
+        {
+          "type": "haptic_feedback",
+          "device": "MX Master 4",
+          "pattern": "subtle_tick"
+        }
+      ]
+    },
+    {
+      "id": "audit_hunk_vs_rules",
+      "title": "Audit Selected Diff vs Rules",
+      "trigger": {
+        "device": "MX Master 4",
+        "input": "Actions Ring \u2014 East Slice (IDE Profile)"
+      },
+      "steps": [
+        {
+          "type": "keystroke",
+          "keys": [
+            "MOD",
+            "C"
+          ]
+        },
+        {
+          "type": "delay_ms",
+          "value": 300
+        },
+        {
+          "type": "keystroke",
+          "keys": [
+            "MOD",
+            "L"
+          ]
+        },
+        {
+          "type": "insert_text",
+          "text": "Audit this diff against CLAUDE.md / AGENTS.md for scope creep, public renames, money math, or masked 4xx/404 errors:\n"
+        },
+        {
+          "type": "keystroke",
+          "keys": [
+            "MOD",
+            "V"
+          ]
+        },
+        {
+          "type": "keystroke",
+          "keys": [
+            "ENTER"
+          ]
+        }
+      ]
+    }
+  ]
+}

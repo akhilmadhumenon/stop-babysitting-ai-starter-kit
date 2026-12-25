@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.local
+
+# .NET / C# build artifacts (Logi Actions SDK)
+bin/
+obj/
+*.user
+*.suo
+
+# Node / Python caches
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
